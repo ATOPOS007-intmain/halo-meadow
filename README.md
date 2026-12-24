@@ -1,6 +1,6 @@
-﻿# 环穹 · Halo Meadow（静态镜像）
+﻿# 环穹 · Halo Meadow
 
-从 https://halo-meadow.itstianyi.chatgpt.site/ 抓取的静态站点：`index.html` + 打包资源（`world/`、`covers/`）+ 四份宣传片 `step-*.mp4`，共 113 个文件约 101 MB。
+纯静态站点：`index.html` + 打包资源（`world/`、`covers/`）+ 四份宣传片 `step-*.mp4`，共 113 个文件约 101 MB。
 
 ## 本地预览
 
@@ -22,4 +22,4 @@ python -m http.server 8080
 | world/ | 108 个打包资源（.dat/.webp/.jpg） |
 | covers/ | 25 张路线封面 |
 | step-wide.mp4 / step-tall.mp4 / step-*-en.mp4 | 中英文横竖版宣传片 |
-| credits.html / icon.svg / across.jpg / earthrise.jpg / *.webp | 页面图片与署名页 |
+| icon.svg / across.jpg / earthrise.jpg / *.webp | 页面图片 |
